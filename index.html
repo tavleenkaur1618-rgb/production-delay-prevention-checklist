@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A practical production delay prevention checklist for small manufacturing businesses. Identify operational gaps and discover where automation can help.">
+<title>Production Delay Prevention Checklist | Free Manufacturing Guide</title>
+<style>
+:root{--navy:#10243a;--blue:#1769aa;--cyan:#38bdf8;--ink:#172b3d;--muted:#617487;--paper:#f4f7fa;--line:#dce5ed;--green:#16a36a;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+nav{background:#0b1c2d;color:#fff;padding:17px 0}.navin{display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--cyan)}.navlink{font-size:14px;text-decoration:none;color:#d7e4ef}
+.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#0b1c2d 0%,#123b5b 58%,#1769aa 100%);color:#fff;padding:78px 0 74px}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-190px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;position:relative;z-index:1}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:#aee6ff;text-transform:uppercase;letter-spacing:.13em;font-size:11px;font-weight:800}.dot{width:7px;height:7px;background:#54d6a2;border-radius:50%}.hero h1{font-size:clamp(38px,5.2vw,62px);line-height:1.04;letter-spacing:-.045em;margin:18px 0}.hero h1 em{font-style:normal;color:#7dd3fc}.hero p{font-size:18px;color:#d3e2ee;max-width:610px;margin:0 0 28px}.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;border-radius:9px;font-weight:800;text-decoration:none;border:1px solid transparent;cursor:pointer;font-size:14px;transition:.2s}.btn.primary{background:#55d6a2;color:#082b27}.btn.primary:hover{background:#78e5b9;transform:translateY(-2px)}.btn.ghost{border-color:#ffffff55;color:#fff}.btn.ghost:hover{background:#ffffff12}.micro{font-size:12px!important;color:#a9bdcc!important;margin-top:14px!important}.preview{background:#fff;color:var(--ink);border-radius:16px;padding:25px;box-shadow:0 25px 70px #06142166;transform:rotate(1deg)}.previewtop{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:16px}.previewtop strong{font-size:13px}.tag{font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--blue);background:#e8f4fc;padding:6px 9px;border-radius:30px}.preview h3{margin:0 0 5px;font-size:21px}.preview small{color:var(--muted)}.minirow{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid #edf1f4;font-size:13px}.tick{width:17px;height:17px;border:1.5px solid #aab9c6;border-radius:4px;flex:none}.previewfoot{margin-top:17px;background:#eff8f5;padding:13px;border-radius:9px;color:#146344;font-size:12px;font-weight:700}
+.trust{background:#fff;border-bottom:1px solid var(--line)}.trustin{display:flex;justify-content:center;gap:38px;flex-wrap:wrap;padding:17px 0;color:#53697b;font-size:12px;font-weight:700}.trustin span{display:flex;align-items:center;gap:8px}.trustin b{color:var(--green);font-size:16px}
+section{padding:72px 0}.sectionhead{text-align:center;max-width:700px;margin:0 auto 35px}.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:var(--blue)}h2{font-size:clamp(29px,3.5vw,42px);line-height:1.12;letter-spacing:-.035em;margin:10px 0 13px;color:var(--navy)}.sectionhead p{color:var(--muted);margin:0}.checkgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.checkcard{background:#fff;border:1px solid var(--line);border-radius:13px;padding:23px;box-shadow:0 5px 18px #19334b08}.checkcard h3{margin:0 0 14px;font-size:17px;display:flex;align-items:center;gap:10px}.num{display:grid;place-items:center;width:29px;height:29px;border-radius:8px;background:#e8f4fc;color:var(--blue);font-size:12px;font-weight:900}.checkitem{display:flex;gap:11px;align-items:flex-start;padding:10px 0;border-top:1px solid #edf1f4;font-size:14px;color:#3f5365;cursor:pointer}.checkitem input{accent-color:var(--green);width:17px;height:17px;margin:2px 0 0;flex:none}.checkitem:has(input:checked) span{text-decoration:line-through;color:#83919d}
+.scorewrap{margin-top:22px;background:#0e2941;color:#fff;border-radius:14px;padding:23px;display:flex;justify-content:space-between;align-items:center;gap:20px}.scorewrap p{margin:3px 0 0;color:#bfd0dd;font-size:13px}.score{font-size:36px;font-weight:900;white-space:nowrap}.score small{font-size:13px;color:#b9cad8;font-weight:600}.scoremsg{font-size:13px;color:#aee6cf;margin-top:4px}
+.opps{background:#eaf2f8}.oppgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.opp{background:#fff;border:1px solid #d9e5ee;border-radius:12px;padding:22px}.opp .symbol{font-size:23px}.opp h3{font-size:16px;margin:10px 0 6px}.opp p{font-size:13px;color:var(--muted);margin:0}.callout{margin-top:28px;padding:20px 22px;border-left:4px solid var(--cyan);background:#fff;border-radius:0 10px 10px 0;color:#496174;font-size:13px}
+.cta{background:linear-gradient(120deg,#0b1c2d,#164c70);color:#fff;padding:68px 0}.ctain{display:grid;grid-template-columns:1fr .8fr;gap:45px;align-items:center}.cta h2{color:#fff}.cta p{color:#c4d6e3}.formbox{background:#fff;color:var(--ink);padding:24px;border-radius:14px;box-shadow:0 18px 50px #06142155}.formbox h3{margin:0 0 5px}.formbox p{color:var(--muted);font-size:12px;margin:0 0 16px}.field{margin:11px 0}.field label{display:block;font-size:11px;font-weight:800;margin-bottom:5px;color:#536779}.field input,.field select,.field textarea{width:100%;border:1px solid #d6e0e8;border-radius:7px;padding:11px 12px;font:inherit;font-size:13px;background:#fbfcfd}.formbox button{width:100%;border:0;margin-top:7px}.fineprint{font-size:10px!important;color:#7a8a98!important;margin-top:10px!important}
+footer{background:#081827;color:#aebfcd;padding:25px 0;font-size:12px}.footin{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footin strong{color:#fff}
+@media(max-width:800px){.hero{padding:58px 0}.hero-grid,.ctain{grid-template-columns:1fr}.preview{max-width:500px}.checkgrid{grid-template-columns:1fr}.oppgrid{grid-template-columns:1fr}.scorewrap{align-items:flex-start;flex-direction:column}.trustin{gap:15px 24px}}
+@media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}.hero h1{font-size:39px}.hero p{font-size:16px}.actions .btn{width:100%}section{padding:54px 0}.preview{padding:19px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap navin"><div class="brand">YOUR BRAND<span>.</span></div><a class="navlink" href="#checklist">Explore the checklist&nbsp; ↓</a></div></nav>
+<header class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow"><i class="dot"></i> FREE MANUFACTURING RESOURCE</div>
+   <h1>Keep production moving. <em>Prevent avoidable delays.</em></h1>
+   <p>15 practical checks to help you spot gaps in inventory, scheduling, maintenance and communication—before they disrupt your production day.</p>
+   <div class="actions"><a class="btn primary" href="#checklist">Use the free checklist&nbsp; →</a><a class="btn ghost" href="#assessment">Request a free assessment</a></div>
+   <p class="micro">Practical. Quick to use. Designed for small and growing manufacturers.</p>
+  </div>
+  <div class="preview">
+   <div class="previewtop"><strong>PRODUCTION HEALTH CHECK</strong><span class="tag">15-POINT CHECKLIST</span></div>
+   <h3>Are you ready for the next shift?</h3><small>A quick look at the essentials.</small>
+   <div class="minirow"><i class="tick"></i> Critical materials are in stock</div>
+   <div class="minirow"><i class="tick"></i> Shift schedule is up to date</div>
+   <div class="minirow"><i class="tick"></i> Maintenance tasks are tracked</div>
+   <div class="minirow"><i class="tick"></i> Production issues reach the right people</div>
+   <div class="minirow"><i class="tick"></i> Daily performance is visible</div>
+   <div class="previewfoot">✓ Identify process gaps before they become bigger problems.</div>
+  </div>
+ </div>
+</header>
+<div class="trust"><div class="wrap trustin"><span><b>✓</b> 15 practical checks</span><span><b>✓</b> Self-assessment score</span><span><b>✓</b> Automation opportunities</span><span><b>✓</b> No-cost resource</span></div></div>
+
+<section id="checklist">
+ <div class="wrap">
+  <div class="sectionhead"><div class="kicker">Your production health check</div><h2>Small gaps can create big interruptions.</h2><p>Check each statement that is consistently true in your operation. Your score will update as you go.</p></div>
+  <div class="checkgrid">
+   <article class="checkcard"><h3><span class="num">01</span> Inventory &amp; raw materials</h3>
+    <label class="checkitem"><input type="checkbox"><span>We monitor raw material stock levels regularly.</span></label>
+    <label class="checkitem"><input type="checkbox"><span>We receive alerts before critical materials run out.</span></label>
+    <label class="checkitem"><input type="checkbox"><span>Purchase orders are sent and followed up on time.</span></label>
+   </article>
+   <article class="checkcard"><h3><span class="num">02</span> Production planning &amp; scheduling</h3>
+    <label class="checkitem"><input type="checkbox"><span>There is a clear production schedule for every shift.</span></label>
+    <label class="checkitem"><input type="checkbox"><span>Production delays are communicated to the right team promptly.</span></label>
+    <label class="checkitem"><input type="checkbox"><span>We track machine downtime and its causes.</span></label>
+   </article>
+   <article class="checkcard"><h3><span class="num">03</span> Equipment &amp; maintenance</h3>
+    <label class="checkitem"><input type="checkbox"><span>Machines are inspected and maintained on schedule.</span></label>
+    <label class="checkitem"><input type="checkbox"><span>We keep records of equipment breakdowns.</span></label>
+    <label class="checkitem"><input type="checkbox"><span>Staff receive reminders about upcoming maintenance.</span></label>
+   </article>
+   <article class="checkcard"><h3><span class="num">04</span> Workforce &amp; communication</h3>
+    <label class="checkitem"><input type="checkbox"><span>Supervisors know about staffing shortages before each shift.</span></label>
+    <label class="checkitem"><input type="checkbox"><span>Production updates are shared between shifts.</span></label>
+    <label class="checkitem"><input type="checkbox"><span>Employees have a clear way to report production issues.</span></label>
+   </article>
+   <article class="checkcard"><h3><span class="num">05</span> Reporting &amp; visibility</h3>
+    <label class="checkitem"><input type="checkbox"><span>Managers receive regular production reports.</span></label>
+    <label class="checkitem"><input type="checkbox"><span>We can identify recurring production bottlenecks.</span></label>
+    <label class="checkitem"><input type="checkbox"><span>Production performance metrics are easy to access.</span></label>
+   </article>
+   <article class="checkcard" style="background:#f7fbfe;display:flex;flex-direction:column;justify-content:center">
+    <div class="kicker">Your score</div><h3 style="font-size:23px;margin:10px 0">How production-ready are your processes?</h3><p style="font-size:13px;color:#617487;margin:0">Complete the checklist to see your score out of 15 and a suggested next step.</p>
+    <div style="margin-top:20px"><a class="btn primary" href="#assessment">Discuss your results&nbsp; →</a></div>
+   </article>
+  </div>
+  <div class="scorewrap" aria-live="polite"><div><strong>Your production readiness score</strong><p id="scoremsg">Select the statements that are consistently true in your business.</p><div class="scoremsg" id="scoreadvice"></div></div><div class="score" id="score">0 <small>/ 15 checks</small></div></div>
+  <p style="font-size:11px;color:#7a8a98;margin:12px 2px 0">This is an informal self-assessment, not a formal operational audit or a guarantee against production delays.</p>
+ </div>
+</section>
+
+<section class="opps">
+ <div class="wrap">
+  <div class="sectionhead"><div class="kicker">Where automation may help</div><h2>More visibility. Less chasing information.</h2><p>Once you identify a gap, the next step is to see whether a simple workflow or automation could help close it.</p></div>
+  <div class="oppgrid">
+   <article class="opp"><div class="symbol">📦</div><h3>Inventory alerts</h3><p>Notify the right person when stock reaches a defined reorder threshold.</p></article>
+   <article class="opp"><div class="symbol">🛠️</div><h3>Maintenance reminders</h3><p>Send scheduled reminders and flag overdue maintenance tasks.</p></article>
+   <article class="opp"><div class="symbol">📊</div><h3>Production reporting</h3><p>Bring updates together and help prepare consistent daily reports.</p></article>
+   <article class="opp"><div class="symbol">🔔</div><h3>Issue notifications</h3><p>Route reported issues to the appropriate supervisor or team.</p></article>
+   <article class="opp"><div class="symbol">🔄</div><h3>Shift handover updates</h3><p>Organize handover information so important updates are easier to find.</p></article>
+   <article class="opp"><div class="symbol">📈</div><h3>Bottleneck visibility</h3><p>Summarize operational data to help managers spot recurring patterns.</p></article>
+  </div>
+  <div class="callout"><strong>Important:</strong> Automation can support alerts, coordination and reporting. It does not replace machine safeguards, qualified maintenance, production controls or human operational decisions.</div>
+ </div>
+</section>
+
+<section class="cta" id="assessment">
+ <div class="wrap ctain">
+  <div><div class="kicker" style="color:#8edcff">Take the next step</div><h2>Find your next opportunity to save time.</h2><p>Get a complimentary initial conversation about your workflow. We’ll discuss one or two processes that may be good candidates for automation—based on your operation, systems and goals.</p><p style="font-size:13px">No pressure. No one-size-fits-all automation pitch. Just a practical conversation.</p></div>
+  <form class="formbox" id="leadform">
+   <h3>Request your free automation assessment</h3><p>Share a few details and we’ll get in touch.</p>
+   <div class="field"><label for="name">YOUR NAME</label><input id="name" name="name" placeholder="Full name" required></div>
+   <div class="field"><label for="company">COMPANY NAME</label><input id="company" name="company" placeholder="Manufacturing business" required></div>
+   <div class="field"><label for="email">WORK EMAIL</label><input id="email" name="email" type="email" placeholder="you@company.com" required></div>
+   <div class="field"><label for="challenge">BIGGEST OPERATIONAL CHALLENGE</label><select id="challenge" name="challenge"><option value="">Select one</option><option>Inventory and purchasing</option><option>Production scheduling</option><option>Equipment maintenance tracking</option><option>Shift communication</option><option>Reporting and manual data entry</option><option>Other</option></select></div>
+   <button class="btn primary" type="submit">Request my assessment&nbsp; →</button>
+   <p class="fineprint">Demo form: connect this form to your CRM, email platform or automation workflow before publishing. Do not enter confidential production information.</p>
+   <div id="formmessage" role="status" style="font-size:12px;color:#146344;margin-top:8px"></div>
+  </form>
+ </div>
+</section>
+<footer><div class="wrap footin"><div><strong>YOUR BRAND</strong> · Manufacturing workflow &amp; AI automation</div><div>Replace the placeholders with your business name, contact details and privacy policy.</div></div></footer>
+<script>
+const boxes=[...document.querySelectorAll('#checklist input[type="checkbox"]')];
+const score=document.getElementById('score'),msg=document.getElementById('scoremsg'),advice=document.getElementById('scoreadvice');
+function updateScore(){const n=boxes.filter(b=>b.checked).length;score.innerHTML=n+' <small>/ 15 checks</small>';
+ if(n>=12){msg.textContent='Strong operational visibility. Keep optimizing and review exceptions.';advice.textContent='Next step: look for opportunities to make existing processes more consistent.'}
+ else if(n>=8){msg.textContent='Some process gaps may be creating avoidable delays.';advice.textContent='Next step: choose one recurring gap and map how it is handled today.'}
+ else if(n>=4){msg.textContent='There may be opportunities to improve visibility and coordination.';advice.textContent='Next step: prioritize inventory, scheduling and issue communication.'}
+ else {msg.textContent='Your operation may benefit from a closer look at its core processes.';advice.textContent='Next step: identify the biggest source of waiting, rework or manual follow-up.'}}
+boxes.forEach(b=>b.addEventListener('change',updateScore));
+document.getElementById('leadform').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formmessage').textContent='Thanks! This demo form is not connected yet. Please connect it to your email or CRM before going live.'});
+</script>
+</body>
+</html>
